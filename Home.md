@@ -15,11 +15,10 @@ To install GoSDK dependency, the following steps are required:
 
 2. Download the SDK file: 14400-4.4.4.40_SOFTWARE_GO_SDK.zip
 
-3. Uncompress
+3. Uncompress GoSDK
 
-4. Build 
-```shell
-$ cd GO_SDK/Gocator
+4. Build GoSDK
+```shell $ cd GO_SDK/Gocator
 $ make -f GoSdk-Gnu.mk 
 ```
 
