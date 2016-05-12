@@ -16,6 +16,10 @@ To install GoSDK dependency, the following steps are required:
 
 3. Uncompress
 
-4. `` cd GO_SDK/Gocator``
+4. ``$ cd GO_SDK/Gocator `` 
+
+5. ``$ make -f GoSdk-Gnu.mk ``
+
+6. Modify line 58 of CMakeFile.txt to add your path (THis point will be improved, see issues)
 
 
