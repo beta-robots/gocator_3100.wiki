@@ -21,12 +21,21 @@ To install GoSDK dependency, the following steps are required:
 
 5. ``$ make -f GoSdk-Gnu.mk ``
 
-6. Modify line 58 of CMakeFile.txt to add your path (THis point will be improved, see issues)
+6. Modify line 58 of CMakeFile.txt to add your path (THis point will be improved, see issue #7)
 
 ### Download
-`` $ git clone``
+`` $ git clone https://github.com/beta-robots/gocator_3100.git``
 
 ### Build
-Once all the dependencies are installed, and the code has been download, the build procedure is the ROS-catkin standard:
+Once all the dependencies are installed, and the code has been download, the build procedure is the ROS-catkin standard. From your ROS workspace: 
+`` $ catkin_make --only-pkg-with-deps gocator_3100 ``
+
+### Execute
+
+1. Plug your camera correctly, in terms of power, signal and **grounding!**
+2. Properly edit the config/gocator_3100_params.yaml according your configuration and needs. 
+3. Call the launch file. From the package folder would be
+`` roslaunch launch/gocator_3100.launch model_tf:=true ``
+
 
 
