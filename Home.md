@@ -1,4 +1,4 @@
-This repository holds code of a ROS-package for point cloud acquisition with a Gocator3109A camera.
+This repository holds code of a ROS-package for point cloud acquisition with a [Gocator3109A](http://lmi3d.com/products/gocator/snapshot-sensor) camera.
 
 ### Dependencies
 The sw has been tested with the following dependencies:
