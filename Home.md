@@ -1,7 +1,8 @@
+### Overview
 This repository holds code of a ROS-package for point cloud acquisition with a [Gocator3109A](http://lmi3d.com/products/gocator/snapshot-sensor) camera.
 
 ### Dependencies
-The sw has been tested with the following dependencies:
+The package has been tested with the following dependencies:
 * Ubuntu 14.04
 * CMake + gcc
 * ROS Indigo
@@ -21,5 +22,11 @@ To install GoSDK dependency, the following steps are required:
 5. ``$ make -f GoSdk-Gnu.mk ``
 
 6. Modify line 58 of CMakeFile.txt to add your path (THis point will be improved, see issues)
+
+### Download
+`` $ git clone``
+
+### Build
+Once all the dependencies are installed, and the code has been download, the build procedure is the ROS-catkin standard:
 
 
