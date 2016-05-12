@@ -12,17 +12,13 @@ The package has been tested with the following dependencies:
 To install GoSDK dependency, the following steps are required: 
 
 1. With a Serial Number of a device, register as a customer at the [LMI website](http://downloads.lmi3d.com/)
-
 2. Download the SDK file: 14400-4.4.4.40_SOFTWARE_GO_SDK.zip
-
 3. Uncompress GoSDK
-
 4. Build GoSDK
 ```shell 
 $ cd GO_SDK/Gocator
 $ make -f GoSdk-Gnu.mk 
 ```
-
 5. Modify line 58 of CMakeFile.txt to add your path (THis point will be improved, see issue #7)
 
 ### Download
