@@ -1,6 +1,8 @@
 ### Overview
 This repository holds code of a ROS-package for point cloud acquisition with a [Gocator3109A](http://lmi3d.com/products/gocator/snapshot-sensor) camera.
 
+![Camera and cloud at rviz](media/gocator_3100_ros_pkg.png)
+
 ### Dependencies
 The package has been tested with the following dependencies:
 * Ubuntu 14.04
