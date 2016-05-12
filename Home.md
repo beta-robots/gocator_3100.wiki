@@ -19,7 +19,6 @@ To install GoSDK dependency, the following steps are required:
 $ cd GO_SDK/Gocator
 $ make -f GoSdk-Gnu.mk 
 ```
-5. Modify line 58 of CMakeFile.txt to add your path (THis point will be improved, see issue #7)
 
 ### Download
 ```shell
@@ -27,7 +26,8 @@ $ git clone https://github.com/beta-robots/gocator_3100.git
 ```
 
 ### Build
-Once all the dependencies are installed, and the code has been download, the build procedure is the ROS-catkin standard. From your ROS workspace: 
+1. Indicate, by editing the CMakeLists.txt of this package (line 58), where GoSDK library is placed (This point should be improved , see issue #7)
+2. The build procedure is the ROS-catkin standard.From your ROS workspace: 
 ```shell
 $ catkin_make --only-pkg-with-deps gocator_3100 
 ```
