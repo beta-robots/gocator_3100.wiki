@@ -8,7 +8,7 @@ The package has been tested with the following dependencies:
 * Ubuntu 14.04
 * CMake + gcc
 * [ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
-* Point Cloud Library (shipped with ROS)
+* [Point Cloud Library v1.7](http://www.pointclouds.org/) (shipped with ROS Indigo)
 * GoSDK library (propietary library from manufacturer LMI Technologies)
 
 To install GoSDK dependency, the following steps are required: 
