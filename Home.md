@@ -1,5 +1,5 @@
 ### Overview
-This repository holds code of a ROS-package for point cloud acquisition with a [Gocator3109A](http://lmi3d.com/products/gocator/snapshot-sensor) camera.
+This repository holds code of a [ROS](www.ros.org) package for point cloud acquisition with a [Gocator3109A](http://lmi3d.com/products/gocator/snapshot-sensor) camera. It is basically a ROS wrapper of the low-level API provided by the [manufacturer LMI Technologies](http://lmi3d.com). 
 
 ![Camera and cloud at rviz](https://github.com/beta-robots/gocator_3100/blob/master/media/gocator_3100_ros_pkg.png)
 
@@ -9,7 +9,7 @@ The package has been tested with the following dependencies:
 * CMake + gcc
 * ROS Indigo
 * Point Cloud Library (shipped with ROS)
-* GoSDK library (propietary library from manufacturer LMI3D)
+* GoSDK library (propietary library from manufacturer LMI Technologies)
 
 To install GoSDK dependency, the following steps are required: 
 
