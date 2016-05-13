@@ -7,7 +7,7 @@ This repository holds code of a [ROS](http://www.ros.org) package for point clou
 The package has been tested with the following dependencies:
 * Ubuntu 14.04
 * CMake + gcc
-* ROS Indigo
+* [ROS Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 * Point Cloud Library (shipped with ROS)
 * GoSDK library (propietary library from manufacturer LMI Technologies)
 
